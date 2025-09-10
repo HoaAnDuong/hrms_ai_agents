@@ -1,0 +1,31 @@
+# Instructional Design for Technical Training
+
+by [Marina](https://yourelearningworld.com/author/elearningyourworld/) [Leave a Comment](https://yourelearningworld.com/instructional-design-for-technical-training/#respond)
+
+* [LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fyourelearningworld.com%2Finstructional-design-for-technical-training%2F&title=Instructional%20Design%20for%20Technical%20Training&summary=Let%E2%80%99s%20face%20it%2C%20developing%20technical%20training%20is%20not%20easy.%20It%E2%80%99s%20much%20easier%20to%20design%20a%20course%20about%20Sexual%20Harassment%20than%20about%20a%20new%20software%20that%20has%20just%20been%20released.%20However%2C%20many%20companies%20want%20to%20train&mini=true "Share on LinkedIn")
+* [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fyourelearningworld.com%2Finstructional-design-for-technical-training%2F&t=Instructional%20Design%20for%20Technical%20Training "Share on Facebook")
+* [Twitter](https://x.com/intent/tweet?text=Instructional%20Design%20for%20Technical%20Training&url=https%3A%2F%2Fyourelearningworld.com%2Finstructional-design-for-technical-training%2F "Share on X")
+* Pinterest
+
+![](https://149346264.v2.pressablecdn.com/wp-content/uploads/2015/10/architect-architecture-blueprint-271667-300x199.jpg)Let’s face it, developing technical training is not easy. It’s much easier to design a course about Sexual Harassment than about a new software that has just been released. However, many companies want to train their employees on using new tools or applications, and those who understand the importance of high quality training, hire professional designers to create the most effective and instructionally sound training solutions.
+
+Unfortunately, many instructional designers create technical training the same way they design all other training courses. The problem, however, is that the goal of any technical training is not to “show and tell” (even in the interactive manner), but to “practice and do.” Teaching learners how to use a new tool or application is not enough as doing so will not help you achieve the ultimate goal of a training program, which is to help learners obtain new knowledge and skills. In fact, if you teach your learners how to use the tool, they will most likely leave the class not knowing a thing. So, if you should not be teaching learners how to use a software, then what is your role as an instructional designer? Well, when designing a highly technical training, you need to focus on the reason why your learners need to know that piece of software and design your training around your learners’ goals, not around the software and what it can and cannot do. Communication is key in attaining that goal. By working with Subject Matter Experts, asking the right questions, and conducting very thorough audience analysis, instructional designers can design highly effective technical training solutions.
+
+When most people hear that they need to take another technical training course, they automatically expect to have [another boring day](https://yourelearningworld.com/motivational-elearning-courses/). Nevertheless, technical training does not need to be boring. In fact, it can be interactive and offer as much hands on practice as possible. Technical training should be very engaging and personalized. If this is an eLearning course, consider offering different levels of interaction, so that learners can choose the most challenging level for themselves and practice their newly acquired skills. Also, be sure that all steps in the theoretical part of your course are clear, accurate and easy to follow. The worst thing that you can do is confuse your learners because you missed an important step in your presentation.
+
+Of course, as an instructional designer, it is not your job to know the tool well. However, it is your responsibility to know how to communicate effectively with your Subject Matter Experts, so that you can obtain the most accurate information for your training materials.
+
+Lastly, never assume that your learners will remember everything presented in the course and always include concise and complete job aids and desk reference guides that learners can use when they need a quick refresher.
+
+### Related Posts
+
+* [Technical Training - How to Make Technical ELearning Stick!](https://yourelearningworld.com/technical-training-how-to-make-technical-elearning-stick/)
+* [Launch of Instructional Design for ELearning Course](https://yourelearningworld.com/launch-of-instructional-design-for-elearning-course/)
+* [Instructional Design for ELearning book is now available on Kindle](https://yourelearningworld.com/instructional-design-for-elearning-book-is-now-available-on-kindle/)
+
+* [LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fyourelearningworld.com%2Finstructional-design-for-technical-training%2F&title=Instructional%20Design%20for%20Technical%20Training&summary=Let%E2%80%99s%20face%20it%2C%20developing%20technical%20training%20is%20not%20easy.%20It%E2%80%99s%20much%20easier%20to%20design%20a%20course%20about%20Sexual%20Harassment%20than%20about%20a%20new%20software%20that%20has%20just%20been%20released.%20However%2C%20many%20companies%20want%20to%20train&mini=true "Share on LinkedIn")
+* [Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fyourelearningworld.com%2Finstructional-design-for-technical-training%2F&t=Instructional%20Design%20for%20Technical%20Training "Share on Facebook")
+* [Twitter](https://x.com/intent/tweet?text=Instructional%20Design%20for%20Technical%20Training&url=https%3A%2F%2Fyourelearningworld.com%2Finstructional-design-for-technical-training%2F "Share on X")
+* Pinterest
+
+Filed Under: [Instructional Design and ELearning](https://yourelearningworld.com/category/instructional-design-and-elearning/) Tagged With: [designing effective training](https://yourelearningworld.com/tag/designing-effective-training/), [eLearning](https://yourelearningworld.com/tag/elearning/), [instructional design](https://yourelearningworld.com/tag/instructional-design/), [Technical training](https://yourelearningworld.com/tag/technical-training/), [training](https://yourelearningworld.com/tag/training/)

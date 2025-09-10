@@ -1,0 +1,10 @@
+.DS_Store
+*.pyc
+*.egg-info
+*.swp
+*.env
+tags
+node_modules
+venv
+__pycache__
+langchain_server/venv

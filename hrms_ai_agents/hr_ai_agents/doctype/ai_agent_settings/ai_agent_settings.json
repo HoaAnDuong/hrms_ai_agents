@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2025-05-04 18:35:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "langchain_server_url",
+  "tool_server_url",
+  "tool_server_api_key",
+  "n8n_webhook_url"
+ ],
+ "fields": [
+  {
+   "fieldname": "langchain_server_url",
+   "fieldtype": "Data",
+   "label": "Langchain Server URL",
+   "reqd": 1,
+   "description": "The base URL for the Langchain Server API (e.g., http://localhost:8500)"
+  },
+  {
+   "fieldname": "tool_server_url",
+   "fieldtype": "Data",
+   "label": "Tool Server URL",
+   "description": "The base URL for the Tool Server API (e.g., http://localhost:8002)"
+  },
+  {
+   "fieldname": "tool_server_api_key",
+   "fieldtype": "Password",
+   "label": "Tool Server API Key",
+   "description": "API Key for authenticating requests to the Tool Server"
+  },
+  {
+   "fieldname": "n8n_webhook_url",
+   "fieldtype": "Data",
+   "label": "n8n Webhook URL",
+   "description": "The URL of the n8n webhook to trigger workflows"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-05-04 20:45:00.000000",
+ "modified_by": "Administrator",
+ "module": "HR AI Agents",
+ "name": "AI Agent Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

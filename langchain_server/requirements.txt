@@ -1,0 +1,49 @@
+# FastAPI and Server
+fastapi
+uvicorn[standard]
+pydantic
+
+# Environment and HTTP
+python-dotenv
+requests
+# httpx # Consider adding if specific Langchain components require it or for general async HTTP
+
+# Langchain Core and Integrations
+langchain
+langchain-core
+langchain-google-genai # For Gemini LLM and Embeddings
+langchain-community # For ChatMessageHistory, potentially other vector stores or loaders
+
+# Google Services
+google-api-python-client # For Google Custom Search tool
+
+# Web Scraping
+beautifulsoup4
+markdownify
+playwright
+
+# Vector Database
+chromadb
+#sentence-transformers # Dependency for ChromaDB's DefaultEmbeddingFunction
+
+# File Processing
+PyMuPDF # For PDF to HTML conversion
+python-docx # Still useful as a fallback or for direct paragraph access if needed
+mammoth # For DOCX to HTML conversion
+PyPDF2 # Kept as per user's explicit add-back, though PyMuPDF is preferred for MD conversion
+openpyxl # For reading .xlsx files
+
+# --- Installation Notes ---
+# 1. Create a virtual environment if you haven't already:
+#    python -m venv venv
+#    source venv/bin/activate  (Linux/macOS)
+#    .\venv\Scripts\activate (Windows)
+#
+# 2. Install these requirements:
+#    pip install -r requirements.txt
+#
+# 3. For Playwright, install browser binaries:
+#    playwright install
+#
+# 4. Ensure your .env file in the langchain_server directory is correctly configured
+#    with API keys (GEMINI_API_KEY, GOOGLE_SEARCH_API_KEY, GOOGLE_CSE_ID, ERPNext credentials).

@@ -1,0 +1,3 @@
+Waiting for www.gartner.com to respond...
+
+Enable JavaScript and cookies to continue

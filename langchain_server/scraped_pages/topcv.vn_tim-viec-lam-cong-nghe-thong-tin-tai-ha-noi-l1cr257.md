@@ -1,0 +1,11 @@
+# www.topcv.vn
+
+Verifying you are human. This may take a few seconds.
+
+www.topcv.vn needs to review the security of your connection before proceeding.
+
+Verification successful
+
+Waiting for www.topcv.vn to respond...
+
+Enable JavaScript and cookies to continue

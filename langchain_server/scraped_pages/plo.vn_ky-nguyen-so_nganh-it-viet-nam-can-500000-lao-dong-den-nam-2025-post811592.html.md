@@ -1,0 +1,1 @@
+## [Ngân hàng Anh tiết lộ 28% người dùng đã trở thành nạn nhân của trò lừa sao chép giọng nói bằng AI](https://plo.vn/ky-nguyen-so/ngan-hang-anh-tiet-lo-28-nguoi-dung-da-tro-thanh-nan-nhan-cua-tro-lua-sao-chep-giong-noi-bang-ai-post811443.html "Ngân hàng Anh tiết lộ 28% người dùng đã trở thành nạn nhân của trò lừa sao chép giọng nói bằng AI")

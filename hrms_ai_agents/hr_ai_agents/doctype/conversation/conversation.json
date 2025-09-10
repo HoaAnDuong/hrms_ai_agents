@@ -1,0 +1,111 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "method",
+ "creation": "2025-05-04 19:10:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "session_id",
+  "user",
+  "title",
+  "vector_db_ref",
+  "chat_interface_tab",
+  "chat_html",
+  "messages_section",
+  "messages"
+ ],
+ "fields": [
+  {
+   "fieldname": "session_id",
+   "fieldtype": "Data",
+   "label": "Session ID",
+   "unique": 1,
+   "read_only": 1,
+   "description": "Unique identifier for the conversation session (UUID)."
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "description": "The user who initiated or participated in the conversation."
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "description": "Optional title for the conversation (e.g., first user message)."
+  },
+   {
+   "fieldname": "vector_db_ref",
+   "fieldtype": "Data",
+   "label": "Vector DB Reference",
+   "description": "Reference/Identifier for this conversation in the Vector Database (e.g., ChromaDB collection name or ID)."
+  },
+  {
+   "fieldname": "chat_interface_tab",
+   "fieldtype": "Tab Break",
+   "label": "Chat Interface",
+   "depends_on": "eval:!doc.__islocal"
+  },
+  {
+   "fieldname": "chat_html",
+   "fieldtype": "HTML",
+   "label": "Chat HTML",
+   "options": ""
+  },
+  {
+   "fieldname": "messages_section",
+   "fieldtype": "Section Break",
+   "label": "Messages"
+  },
+  {
+   "fieldname": "messages",
+   "fieldtype": "Table",
+   "label": "Messages",
+   "options": "Message",
+   "description": "Table containing the individual messages of the conversation."
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-08 23:14:30.000000",
+ "modified_by": "Administrator",
+ "module": "HR AI Agents",
+ "name": "Conversation",
+ "naming_rule": "By method - autoname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "if_owner": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

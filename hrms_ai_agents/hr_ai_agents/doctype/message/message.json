@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2025-05-04 19:30:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sender",
+  "message",
+  "timestamp",
+  "is_user",
+  "chain_of_action",
+  "result"
+],
+"fields": [
+  {
+   "fieldname": "sender",
+   "fieldtype": "Data",
+   "label": "Sender",
+   "reqd": 1,
+   "description": "Indicates who sent the message (User, AI Agent Name, etc.)."
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Text",
+   "label": "Message",
+   "reqd": 1,
+   "description": "The content of the message."
+  },
+  {
+   "fieldname": "timestamp",
+   "fieldtype": "Datetime",
+   "label": "Timestamp",
+   "read_only": 1,
+   "description": "The date and time the message was sent."
+  },
+  {
+   "fieldname": "chain_of_action",
+   "fieldtype": "Link",
+   "label": "Chain of Action",
+   "options": "Chain of Action",
+   "description": "Link to the Chain of Action document, if this message initiated or is part of one."
+  },
+  {
+   "fieldname": "is_user",
+   "fieldtype": "Check",
+   "label": "Is User",
+   "description": "Indicates if the message was sent by the user."
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Code",
+   "label": "Result",
+   "options": "JSON"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-05-04 19:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "HR AI Agents",
+ "name": "Message",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
